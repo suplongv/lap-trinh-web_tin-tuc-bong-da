@@ -1,0 +1,15 @@
+# Hệ điều hành & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# File cấu hình môi trường cục bộ (nếu có)
+config/config.local.php
+
+# Không đẩy ảnh upload thử nghiệm ở máy cá nhân lên Git, nhưng vẫn giữ cấu trúc thư mục images/
+images/posts/*
+!images/posts/.gitkeep
+images/avatars/*
+!images/avatars/.gitkeep

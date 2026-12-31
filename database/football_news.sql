@@ -1,0 +1,5 @@
+-- =====================================================================
+-- File: database/football_news.sql
+-- Phụ trách: Thành viên 1 (Leader)
+-- Nhiệm vụ: Viết câu lệnh tạo CSDL & các bảng (users, categories, posts, post_images, comments) + dữ liệu mẫu.
+-- =====================================================================
